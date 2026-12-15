@@ -21,6 +21,7 @@ I build and write about the building blocks of backend systems: command/query se
 
 | Project | What it shows |
 |---|---|
+| [**orderflow**](https://github.com/TrongDatUTC/orderflow) | Event-driven microservices: CQRS orders API, gRPC stock check, Kafka events, Docker Compose, unit tests |
 | [**cqrs-impl**](https://github.com/TrongDatUTC/cqrs-impl) | CQRS with a hand-rolled command dispatcher and DI-resolved handlers, no MediatR |
 | [**kafka-impl**](https://github.com/TrongDatUTC/kafka-impl) | Kafka producer and consumer services with health checks, plus a one-command local broker |
 | [**grpc-implementation**](https://github.com/TrongDatUTC/grpc-implementation) | gRPC server-streaming over a shared protobuf contract |
@@ -32,8 +33,8 @@ I build and write about the building blocks of backend systems: command/query se
 
 ## Currently exploring
 
-- Event-driven microservices with Kafka and CQRS
-- Observability and integration testing with Testcontainers
+- Reliable messaging: transactional outbox and sagas on top of [orderflow](https://github.com/TrongDatUTC/orderflow)
+- Integration testing with Testcontainers and tracing with OpenTelemetry
 
 ## Principles
 
