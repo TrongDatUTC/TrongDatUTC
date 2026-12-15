@@ -22,10 +22,10 @@ I build and write about the building blocks of backend systems: command/query se
 | Project | What it shows |
 |---|---|
 | [**orderflow**](https://github.com/TrongDatUTC/orderflow) | Event-driven microservices: CQRS orders API, gRPC stock check, Kafka events, Docker Compose, unit tests |
-| [**cqrs-impl**](https://github.com/TrongDatUTC/cqrs-impl) | CQRS with a hand-rolled command dispatcher and DI-resolved handlers, no MediatR |
-| [**kafka-impl**](https://github.com/TrongDatUTC/kafka-impl) | Kafka producer and consumer services with health checks, plus a one-command local broker |
-| [**grpc-implementation**](https://github.com/TrongDatUTC/grpc-implementation) | gRPC server-streaming over a shared protobuf contract |
-| [**razor-page-impl**](https://github.com/TrongDatUTC/razor-page-impl) | Razor Pages CRUD with EF Core change tracking and distributed caching |
+| [**aspnetcore-cqrs-dispatcher**](https://github.com/TrongDatUTC/aspnetcore-cqrs-dispatcher) | CQRS with a hand-rolled command dispatcher and DI-resolved handlers, no MediatR |
+| [**dotnet-kafka-producer-consumer**](https://github.com/TrongDatUTC/dotnet-kafka-producer-consumer) | Kafka producer and consumer services with health checks, plus a one-command local broker |
+| [**dotnet-grpc-server-streaming**](https://github.com/TrongDatUTC/dotnet-grpc-server-streaming) | gRPC server-streaming over a shared protobuf contract |
+| [**razor-pages-efcore-ncache**](https://github.com/TrongDatUTC/razor-pages-efcore-ncache) | Razor Pages CRUD with EF Core change tracking and distributed caching |
 
 ### In production
 
